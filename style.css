@@ -1,0 +1,193 @@
+/* Flipkart Clone - Student Project */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightgray;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar */
+.navbar {
+    background-color: blue !important;
+    padding: 8px 15px;
+}
+
+.navbar-brand {
+    color: white !important;
+    font-weight: bold;
+    font-style: italic;
+    font-size: 22px;
+}
+
+.navbar-brand span {
+    font-size: 10px;
+    color: yellow;
+    display: block;
+}
+
+.nav-link {
+    color: white !important;
+}
+
+.nav-link:hover {
+    color: yellow !important;
+}
+
+.search-box {
+    width: 350px;
+    border: none;
+    padding: 7px 12px;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+.login-btn {
+    background-color: white;
+    color: blue;
+    border: none;
+    padding: 5px 25px;
+    font-weight: bold;
+}
+
+.login-btn:hover {
+    background-color: lightgray;
+    color: blue;
+}
+
+/* Product Cards */
+.product-card {
+    background: white;
+    border: 1px solid gray;
+    padding: 10px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.product-card:hover {
+    box-shadow: 0 3px 8px gray;
+}
+
+.product-card img {
+    width: 120px;
+    height: 130px;
+    object-fit: contain;
+}
+
+.product-card h6 {
+    font-size: 13px;
+    margin-top: 8px;
+    height: 30px;
+    overflow: hidden;
+    color: black;
+}
+
+.price {
+    font-weight: bold;
+    color: black;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: gray;
+    font-size: 12px;
+}
+
+.discount {
+    color: green;
+    font-size: 12px;
+}
+
+.rating-badge {
+    background: green;
+    color: white;
+    padding: 1px 5px;
+    border-radius: 3px;
+    font-size: 11px;
+}
+
+/* Sections */
+.offer-bar {
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.section-title {
+    background: white;
+    padding: 10px 15px;
+    font-weight: bold;
+    border-bottom: 2px solid blue;
+}
+
+/* Filters */
+.filter-box {
+    background: white;
+    padding: 12px;
+}
+
+.filter-box h6 {
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-top: 10px;
+    color: black;
+}
+
+.filter-box label {
+    font-size: 12px;
+    display: block;
+    color: black;
+}
+
+/* Login Page */
+.login-left {
+    background-color: blue;
+    color: white;
+    padding: 30px;
+    width: 40%;
+}
+
+.login-right {
+    padding: 30px;
+    width: 60%;
+    background: white;
+}
+
+/* Footer */
+.footer {
+    background-color: darkslategray;
+    color: gray;
+    padding: 25px 0 10px 0;
+    margin-top: 20px;
+}
+
+.footer h6 {
+    color: gray;
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .search-box {
+        width: 180px;
+    }
+    .product-card img {
+        width: 90px;
+        height: 100px;
+    }
+}

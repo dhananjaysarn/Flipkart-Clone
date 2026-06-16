@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Flipkart</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Flipkart <span>Explore Plus &#9733;</span></a>
+            <input type="text" class="search-box" placeholder="Search for products, brands and more">
+            <div>
+                <a href="login.html" class="btn login-btn me-2">Login</a>
+                <a href="cart.html" class="nav-link d-inline">&#128722; Cart</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <div class="bg-white p-2" style="font-size:13px;">
+        <a href="index.html" style="color:blue;">Home</a> &gt; My Cart
+    </div>
+
+    <!-- Cart Content -->
+    <div class="container mt-3">
+        <div class="row">
+            <!-- Cart Items -->
+            <div class="col-md-8">
+                <div class="bg-white p-3 rounded mb-3">
+                    <h5 class="fw-bold">My Cart (3 items)</h5>
+                    <hr>
+
+                    <!-- Item 1 -->
+                    <div class="d-flex align-items-center p-2 border-bottom">
+                        <img src="assets/phone.jpg" alt="Phone" 
+                             style="width:80px; height:80px; object-fit:contain; margin-right:15px;">
+                        <div>
+                            <h6>Samsung Galaxy M14 5G (128 GB)</h6>
+                            <p style="font-size:12px; color:gray;">Seller: SuperComNet</p>
+                            <span class="price">&#8377;10,999</span>
+                            <span class="old-price">&#8377;16,999</span>
+                            <span class="discount">35% off</span>
+                            <p style="font-size:12px; color:green;">Delivery by Jun 12</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="d-flex align-items-center p-2 border-bottom">
+                        <img src="assets/headphone.jpg" alt="Headphone" 
+                             style="width:80px; height:80px; object-fit:contain; margin-right:15px;">
+                        <div>
+                            <h6>boAt Rockerz 450 Bluetooth Headphone</h6>
+                            <p style="font-size:12px; color:gray;">Seller: boAt Official</p>
+                            <span class="price">&#8377;1,299</span>
+                            <span class="old-price">&#8377;3,990</span>
+                            <span class="discount">67% off</span>
+                            <p style="font-size:12px; color:green;">Delivery by Jun 10</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="d-flex align-items-center p-2">
+                        <img src="assets/shoes.jpg" alt="Shoes" 
+                             style="width:80px; height:80px; object-fit:contain; margin-right:15px;">
+                        <div>
+                            <h6>Nike Revolution 6 Running Shoes</h6>
+                            <p style="font-size:12px; color:gray;">Seller: Nike India</p>
+                            <span class="price">&#8377;2,999</span>
+                            <span class="old-price">&#8377;5,695</span>
+                            <span class="discount">47% off</span>
+                            <p style="font-size:12px; color:green;">Delivery by Jun 11</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Price Summary -->
+            <div class="col-md-4">
+                <div class="bg-white p-3 rounded">
+                    <h6 style="color:gray; text-transform:uppercase;">Price Details</h6>
+                    <hr>
+                    <div class="d-flex justify-content-between mb-2">
+                        <span>Price (3 items)</span>
+                        <span>&#8377;26,684</span>
+                    </div>
+                    <div class="d-flex justify-content-between mb-2">
+                        <span>Discount</span>
+                        <span style="color:green;">- &#8377;11,387</span>
+                    </div>
+                    <div class="d-flex justify-content-between mb-2">
+                        <span>Delivery Charges</span>
+                        <span style="color:green;">FREE</span>
+                    </div>
+                    <hr>
+                    <div class="d-flex justify-content-between fw-bold" style="font-size:16px;">
+                        <span>Total Amount</span>
+                        <span>&#8377;15,297</span>
+                    </div>
+                    <p style="font-size:13px; color:green; margin-top:8px;">
+                        You will save &#8377;11,387 on this order
+                    </p>
+                    <button class="btn text-white fw-bold w-100 mt-2" 
+                            style="background:orange; padding:12px;">
+                        PLACE ORDER
+                    </button>
+                </div>
+
+                <div class="bg-white p-3 rounded mt-3">
+                    <p style="font-size:13px; color:gray; margin:0;">
+                        Safe and Secure Payments. Easy returns. 
+                        100% Authentic products.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-6 col-md-3">
+                    <h6>ABOUT</h6>
+                    <a href="about.html">About Us</a><br>
+                    <a href="contact.html">Contact Us</a><br>
+                    <a href="#">Careers</a><br>
+                    <a href="#">Flipkart Stories</a>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h6>HELP</h6>
+                    <a href="#">Payments</a><br>
+                    <a href="#">Shipping</a><br>
+                    <a href="#">Cancellation</a><br>
+                    <a href="#">FAQ</a>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h6>POLICY</h6>
+                    <a href="#">Return Policy</a><br>
+                    <a href="#">Terms of Use</a><br>
+                    <a href="#">Security</a><br>
+                    <a href="#">Privacy</a>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h6>SOCIAL</h6>
+                    <a href="#">Facebook</a><br>
+                    <a href="#">Twitter</a><br>
+                    <a href="#">YouTube</a><br>
+                    <a href="#">Instagram</a>
+                </div>
+            </div>
+            <hr style="border-color:gray;">
+            <p class="text-center" style="font-size:11px;">&#169; 2007-2024 Flipkart.com</p>
+        </div>
+    </footer>
+
+</body>
+</html>
